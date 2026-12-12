@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Каталог — ТехноМир</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div class="logo">ТехноМир</div>
+        <nav class="main-nav">
+          <ul role="list">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="about.html">О нас</a></li>
+            <li><a href="catalog.html" class="active">Каталог</a></li>
+            <li><a href="gallery.html">Галерея</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </nav>
+        <button class="theme-toggle" aria-label="Переключить тему">🌙</button>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <div class="container">
+          <h1>Каталог компьютеров</h1>
+
+          <!-- Поиск по каталогу -->
+          <div class="filter-bar">
+            <input
+              type="text"
+              id="product-search"
+              placeholder="🔍 Поиск по названию..."
+            />
+          </div>
+
+          <!-- Сетка товаров -->
+          <div class="products-grid">
+            <article class="product-card" data-name="office pro офисный">
+              <img
+                src="pc-office.jpg"
+                alt="Офисный компьютер ТехноМир Office Pro"
+              />
+              <div class="product-card__body">
+                <div class="product-card__title">Office Pro</div>
+                <p class="product-card__specs">Intel i5 · 16 GB · SSD 512 GB</p>
+                <div class="product-card__price">35 000 ₽</div>
+                <button
+                  class="btn"
+                  data-open-modal
+                  data-name="Office Pro"
+                  data-price="35000"
+                >
+                  Купить
+                </button>
+              </div>
+            </article>
+
+            <article class="product-card" data-name="gaming start игровой">
+              <img
+                src="pc-gaming-start.jpg"
+                alt="Игровой компьютер ТехноМир Gaming Start"
+              />
+              <div class="product-card__body">
+                <div class="product-card__title">Gaming Start</div>
+                <p class="product-card__specs">Intel i5 · RTX 4060 · 16 GB</p>
+                <div class="product-card__price">75 000 ₽</div>
+                <button
+                  class="btn"
+                  data-open-modal
+                  data-name="Gaming Start"
+                  data-price="75000"
+                >
+                  Купить
+                </button>
+              </div>
+            </article>
+
+            <article class="product-card" data-name="gaming pro игровой белый">
+              <img
+                src="pc-gaming-pro.jpg.png"
+                alt="Игровой компьютер ТехноМир Gaming Pro в белом корпусе"
+              />
+              <div class="product-card__body">
+                <div class="product-card__title">Gaming Pro</div>
+                <p class="product-card__specs">Intel i7 · RTX 4070 · 32 GB</p>
+                <div class="product-card__price">120 000 ₽</div>
+                <button
+                  class="btn"
+                  data-open-modal
+                  data-name="Gaming Pro"
+                  data-price="120000"
+                >
+                  Купить
+                </button>
+              </div>
+            </article>
+
+            <article class="product-card" data-name="gaming ultra игровой топ">
+              <img
+                src="pc-gaming-ultra.jpg.png"
+                alt="Игровой компьютер ТехноМир Gaming Ultra с RGB-подсветкой"
+              />
+              <div class="product-card__body">
+                <div class="product-card__title">Gaming Ultra</div>
+                <p class="product-card__specs">Intel i9 · RTX 4080 · 64 GB</p>
+                <div class="product-card__price">180 000 ₽</div>
+                <button
+                  class="btn"
+                  data-open-modal
+                  data-name="Gaming Ultra"
+                  data-price="180000"
+                >
+                  Купить
+                </button>
+              </div>
+            </article>
+
+            <article
+              class="product-card"
+              data-name="workstation рабочая станция"
+            >
+              <img
+                src="pc-workstation.jpg.png"
+                alt="Рабочая станция ТехноМир Workstation"
+              />
+              <div class="product-card__body">
+                <div class="product-card__title">Workstation</div>
+                <p class="product-card__specs">Intel i9 · RTX 4090 · 128 GB</p>
+                <div class="product-card__price">280 000 ₽</div>
+                <button
+                  class="btn"
+                  data-open-modal
+                  data-name="Workstation"
+                  data-price="280000"
+                >
+                  Купить
+                </button>
+              </div>
+            </article>
+
+            <article class="product-card" data-name="mini pc компактный неттоп">
+              <img
+                src="pc-mini.jpg.png"
+                alt="Компактный компьютер ТехноМир Mini PC"
+              />
+              <div class="product-card__body">
+                <div class="product-card__title">Mini PC</div>
+                <p class="product-card__specs">
+                  Intel N100 · 16 GB · SSD 512 GB
+                </p>
+                <div class="product-card__price">29 900 ₽</div>
+                <button
+                  class="btn"
+                  data-open-modal
+                  data-name="Mini PC"
+                  data-price="29900"
+                >
+                  Купить
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Модальное окно покупки -->
+    <div class="modal" id="buyModal">
+      <div class="modal__content">
+        <button class="modal__close">×</button>
+        <h2>Оформление покупки</h2>
+        <p>Товар: <strong class="modal__name"></strong></p>
+        <p>Стоимость: <strong class="modal__price"></strong></p>
+        <button class="btn">Перейти к оплате</button>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-bottom">© 2026 ТехноМир</div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Галерея — ТехноМир</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div class="logo">ТехноМир</div>
+        <nav class="main-nav">
+          <ul role="list">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="about.html">О нас</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="gallery.html" class="active">Галерея</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </nav>
+        <button class="theme-toggle" aria-label="Переключить тему">🌙</button>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <div class="container">
+          <h1>Галерея сборок</h1>
+          <p style="text-align: center; color: #6b7280">
+            Реальные фото наших готовых конфигураций — от офисных неттопов до
+            стримерских станций.
+          </p>
+
+          <div class="slider">
+            <div class="slider__track">
+              <figure class="slider__slide">
+                <img
+                  src="gallery-1.jpg.png"
+                  alt="Игровой компьютер в чёрном корпусе с фиолетовой RGB-подсветкой и видеокартой GeForce RTX"
+                  loading="lazy"
+                />
+                <figcaption class="slider__caption">
+                  Игровая сборка с RGB-подсветкой
+                </figcaption>
+              </figure>
+
+              <figure class="slider__slide">
+                <img
+                  src="gallery-2.jpg.png"
+                  alt="Компактный мини-ПК на столе рядом с монитором и клавиатурой"
+                  loading="lazy"
+                />
+                <figcaption class="slider__caption">
+                  Компактный офисный ПК
+                </figcaption>
+              </figure>
+
+              <figure class="slider__slide">
+                <img
+                  src="gallery-3.jpg.png"
+                  alt="Рабочая станция с двумя мониторами и 3D-моделью автомобиля в CAD-редакторе"
+                  loading="lazy"
+                />
+                <figcaption class="slider__caption">
+                  Рабочая станция для 3D-моделирования
+                </figcaption>
+              </figure>
+
+              <figure class="slider__slide">
+                <img
+                  src="gallery-4.jpg.png"
+                  alt="Стримерская сборка с несколькими мониторами, кольцевой лампой и микрофоном"
+                  loading="lazy"
+                />
+                <figcaption class="slider__caption">
+                  Сборка для стримеров
+                </figcaption>
+              </figure>
+            </div>
+            <button
+              class="slider__btn slider__btn--prev"
+              aria-label="Предыдущий слайд"
+            >
+              ‹
+            </button>
+            <button
+              class="slider__btn slider__btn--next"
+              aria-label="Следующий слайд"
+            >
+              ›
+            </button>
+            <div class="slider__dots"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-bottom">© 2026 ТехноМир</div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ТехноМир — продажа компьютеров</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      .promo-banner {
+        background: linear-gradient(90deg, #ff6d00, #1a73e8);
+        color: #fff;
+        padding: 14px;
+        text-align: center;
+        font-weight: 600;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div class="logo">ТехноМир</div>
+        <nav class="main-nav">
+          <ul role="list">
+            <li><a href="index.html" class="active">Главная</a></li>
+            <li><a href="about.html">О нас</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="gallery.html">Галерея</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </nav>
+        <button class="theme-toggle" aria-label="Переключить тему">🌙</button>
+      </div>
+    </header>
+
+    <main>
+      <div class="promo-banner">
+        🔥 Скидка 15% на игровые ПК до конца месяца!
+      </div>
+
+      <section class="hero">
+        <div class="container">
+          <div>
+            <h1 class="hero__title">Компьютеры для любых задач</h1>
+            <p class="hero__text">
+              Игровые станции, офисные ПК и рабочие станции для профессионалов.
+              Сборка под заказ, гарантия 3 года, доставка по всей России.
+            </p>
+            <a href="catalog.html" class="btn btn--accent">Смотреть каталог</a>
+          </div>
+
+          <form class="calc" id="calcForm">
+            <h3>💻 Калькулятор сборки</h3>
+            <label>Процессор</label>
+            <select id="cpu">
+              <option value="15000">Intel Core i5 — 15 000 ₽</option>
+              <option value="28000">Intel Core i7 — 28 000 ₽</option>
+              <option value="45000">Intel Core i9 — 45 000 ₽</option>
+            </select>
+            <label>Видеокарта</label>
+            <select id="gpu">
+              <option value="25000">RTX 4060 — 25 000 ₽</option>
+              <option value="45000">RTX 4070 — 45 000 ₽</option>
+              <option value="75000">RTX 4080 — 75 000 ₽</option>
+            </select>
+            <label>Оперативная память</label>
+            <select id="ram">
+              <option value="5000">16 GB — 5 000 ₽</option>
+              <option value="10000">32 GB — 10 000 ₽</option>
+              <option value="20000">64 GB — 20 000 ₽</option>
+            </select>
+            <label>Накопитель</label>
+            <select id="storage">
+              <option value="4000">SSD 512 GB — 4 000 ₽</option>
+              <option value="7000">SSD 1 TB — 7 000 ₽</option>
+              <option value="14000">SSD 2 TB — 14 000 ₽</option>
+            </select>
+            <div class="calc__result" id="calcResult">0 ₽</div>
+          </form>
+        </div>
+      </section>
+
+      <section>
+        <div class="container">
+          <h2 class="section-title">Почему выбирают нас</h2>
+          <div class="features">
+            <article class="feature-card">
+              <div class="feature-card__icon">⚙️</div>
+              <h3>Сборка под заказ</h3>
+              <p>
+                Соберём ПК под ваши задачи и бюджет. Тестируем каждую сборку
+                перед отправкой.
+              </p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-card__icon">🛡</div>
+              <h3>Гарантия 3 года</h3>
+              <p>
+                Официальная гарантия на все комплектующие. Бесплатный ремонт в
+                сервисных центрах.
+              </p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-card__icon">🚚</div>
+              <h3>Доставка по РФ</h3>
+              <p>
+                Доставляем в любой город России. Страховка груза включена в
+                стоимость.
+              </p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-card__icon">💳</div>
+              <h3>Рассрочка 0%</h3>
+              <p>Оформите рассрочку без переплат на срок до 24 месяцев.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="container">
+          <h2 class="section-title">Последние новости</h2>
+          <dl class="news-list">
+            <dt>15 декабря — Поступление RTX 5070</dt>
+            <dd>Новые видеокарты NVIDIA уже в наличии. Предзаказ открыт.</dd>
+            <dt>10 декабря — Чёрная пятница</dt>
+            <dd>Скидки до 30% на готовые сборки. Успейте купить!</dd>
+            <dt>1 декабря — Новый сервисный центр</dt>
+            <dd>Открыли филиал в Новосибирске. Ремонт и апгрейд на месте.</dd>
+          </dl>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal" id="buyModal">
+      <div class="modal__content">
+        <button class="modal__close">×</button>
+        <h2>Оформление покупки</h2>
+        <p>Товар: <strong class="modal__name"></strong></p>
+        <p>Стоимость: <strong class="modal__price"></strong></p>
+        <p>Менеджер свяжется с вами в течение 15 минут.</p>
+        <button
+          class="btn"
+          onclick="
+            alert('Заявка принята!');
+            document.getElementById('buyModal').classList.remove('open');
+          "
+        >
+          Подтвердить
+        </button>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h3>ТехноМир</h3>
+            <p>Продажа компьютеров и комплектующих с 2026 года.</p>
+          </div>
+          <div>
+            <h3>Разделы</h3>
+            <a href="about.html">О нас</a>
+            <a href="catalog.html">Каталог</a>
+            <a href="gallery.html">Галерея</a>
+          </div>
+          <div>
+            <h3>Контакты</h3>
+            <a href="tel:+78001002030">📞 8 800 100-20-30</a>
+            <a href="mailto:info@technomir.ru">✉ info@technomir.ru</a>
+          </div>
+        </div>
+        <div class="footer-bottom">© 2026 ТехноМир. Все права защищены.</div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
